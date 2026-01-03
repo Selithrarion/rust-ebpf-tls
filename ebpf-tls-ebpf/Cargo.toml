@@ -1,0 +1,18 @@
+[package]
+name = "ebpf-tls-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+ebpf-tls-common = { path = "../ebpf-tls-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+network-types = "0.1.0"
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "ebpf-tls"
+path = "src/main.rs"
